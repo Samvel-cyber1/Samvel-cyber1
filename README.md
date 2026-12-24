@@ -16,6 +16,12 @@
 - Бот-шоурум в российском мессенджере **MAX**: [max.ru/se13290172_1_bot](https://max.ru/se13290172_1_bot)
 - Бот-шоурум и PDF-гайды в **Telegram**: [@BuznesRadar_Bot](https://t.me/BuznesRadar_Bot)
 
+### Живой двухдоменный E-commerce стенд (OpenCart 3 → HMAC-SHA256 → Outbox + Live CRM)
+- Магазин OpenCart 3 (виджет подбора + реальная корзина): https://www.megafaza.ru/
+- Отдельная принимающая система (буфер Outbox + read-only Live CRM): https://buznesradar.ru/ecom-crm/
+
+Что можно проверить руками: имитация сбоя CRM (`HTTP 503`), повторная отправка того же `event_id` (раздельные счётчики попыток и дублей), подписанная HMAC-оплата прямо из виджета, инвариант `paid_rub <= total_rub` (`overpayment_review`), сценарий «оплата пришла раньше сделки» (`pending_match -> matched_delayed`) и Sandbox вебхука эквайринга для любых заказов, включая `OC-*` из корзины OpenCart.
+
 #### Площадки и контакты
 - **Workspace.ru (кейсы):** [workspace.ru/id/samvel-tovmasyan](https://workspace.ru/id/samvel-tovmasyan/)
 - **Kwork:** [kwork.ru/user/samoto81](https://kwork.ru/user/samoto81)
