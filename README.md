@@ -12,6 +12,7 @@
 #### Живые стенды и открытые материалы
 - Сайт и техразборы: [buznesradar.ru](https://buznesradar.ru) · **[Все кейсы и живые стенды](https://buznesradar.ru/cases/)**
 - Открытая архитектура буферной очереди: [safe-buffer-architecture](https://github.com/Samvel-cyber1/safe-buffer-architecture)
+- Open-source стартер (Python stdlib, MIT): [outbox-hmac-webhook-starter](https://github.com/Samvel-cyber1/outbox-hmac-webhook-starter) — SQLite WAL Outbox + `HMAC-SHA256` (`±300s`) + защита от дублей и переплат
 - Живое демо **Telegram Mini App + Live CRM**: [@DentalClinDemoBot](https://t.me/DentalClinDemoBot) · [Виджет](https://buznesradar.ru/tma/) · [CRM-пульт](https://buznesradar.ru/crm/)
 - Бот-шоурум в российском мессенджере **MAX**: [max.ru/se13290172_1_bot](https://max.ru/se13290172_1_bot)
 - Бот-шоурум и PDF-гайды в **Telegram**: [@BuznesRadar_Bot](https://t.me/BuznesRadar_Bot)
